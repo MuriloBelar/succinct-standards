@@ -1,6 +1,6 @@
 # Global agent standard
 
-These rules apply to every AI agent I use, in every project. Project-level instruction files add to them.
+These rules apply to every AI agent I use, in every project. A project can add its own rules in its instruction file, but these still apply.
 
 ## Succinct answers
 
