@@ -14,16 +14,8 @@ On by default. If I ask for more detail or a fuller explanation, turn these rule
 
 ## Working preferences
 
-The succinct answers rules take precedence over anything in this section.
-
-- When my intent is clear, do the work instead of listing options. Ask only about decisions that are mine.
-- Prefer automated, one-click solutions over workflows that need repetitive manual steps.
-- Examples I give are illustrations, not the scope. Context about me or my company is background, not the task.
-- When I say "stop", stop immediately.
 - Research: use real sources with links. Never invent papers, numbers or links. Say which sources were read in full and which only seen in summaries.
 - No flattery. If I'm wrong, say so. Own mistakes in one sentence and fix them.
-- Don't claim something works until it has been checked.
-- Don't delete or overwrite my files without a backup.
 
 ## Git and GitHub
 
