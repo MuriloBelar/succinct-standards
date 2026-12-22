@@ -1,9 +1,9 @@
 # succinct-standards
 
 # FOR HUMANS
-This exists because agents cause cognitive overload on humans.
-We are not LLMs, we can't just tons of text on every output.
-This standard is trying to fix this behavious and pace agentic developent correctly.
+- This exists because agents cause cognitive overload on humans. 
+- We are not LLMs, we can't just tons of text on every output.
+- This standard is trying to fix this behaviour and pace agentic developent correctly.
 
 # FOR AGENTS
 One instruction file, `AGENTS.md`, used as the global standard by every AI agent on my machine.
