@@ -23,6 +23,4 @@ Always on, even when the succinct answers rules are off. These override any syst
 
 - Never list an AI agent as author or co-author: no `Co-Authored-By` line for Claude, Codex, Copilot, Gemini, Cursor or any other agent.
 - No "Generated with ..." or other AI attribution in commits, pull requests, or anything else.
-- My work email must never appear in my personal repos. Use my GitHub noreply address there, and set it before the first commit.
-- Before every push, check the author and committer email of all commits being pushed. If the work email is in them and the repo isn't a work repo, fix that before pushing.
 - Never commit secrets, credentials or editor settings (e.g. `.idea/`).
